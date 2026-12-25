@@ -1,77 +1,70 @@
-<!-- ================= ANIMATED WAVE BANNER ================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0326,50:6a0dad,100:c77dff&height=220&section=header&text=Kshitija%20Raskar&fontSize=55&fontColor=00ff41&fontAlignY=38&desc=%3E%20SYSTEM.INITIALIZED&descAlignY=55&descSize=20&animation=fadeIn" width="100%"/>
-</p>
+<p align="center"><img src="./banner.svg" width="100%" alt="Hi, I'm Kshitija. CSE student, AI/ML and full-stack, Pune."></p>
 
-<!-- ================= TERMINAL BOOT TYPING ANIMATION ================= -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%3E+booting+dev_environment...;%3E+loading+cse_student.exe+%5BOK%5D;%3E+compiling+ideas+into+code;%3E+status%3A+ONLINE+_" alt="Typing SVG" />
-</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=TRANSMISSIONS%20RECEIVED&color=00ff41&style=for-the-badge&labelColor=0d1117" alt="profile views" />
-</p>
+### 👩‍💻 About me
 
----
-
-<!-- ================= ASCII TERMINAL BLOCK ================= -->
+```yaml
+name: Kshitija Raskar (KSH)
+studying: B.Tech Computer Science, 2nd year, MIT Academy of Engineering
+focus: [AI/ML, full-stack, DevOps]
+experience: AI intern at CodeAlpha
+off_screen: [sketching, writing, reading, music]
 ```
 
-┌─[ksh-0037@github]─[~]
-└──╼ $ whoami
+### 🧰 Skills
 
-  NAME        : Kshitija Raskar
-  ROLE        : 2nd Year CSE (Btech) Student
-  LOCATION    : Pune, India
-  STACK       : Python · C · C++ · Java (in progress)
-  MISSION     : Learning to build real, ship-worthy projects
-  STATUS      : 🟢 Open to collaborating on projects
+**I build with**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-444444?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 
-└──╼ $ _
+**Learning now**<br>
+<img src="https://img.shields.io/badge/Java-5382A1?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"> <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
 
-```
-
----
-
-### 📡 LIVE FEED — currently in progress
-```diff
-+ [ACTIVE]   Working on my first project — details coming soon
-+ [LEARNING] Java, and how to get involved in real-world projects
-+ [OPEN]     Looking to collaborate — students & devs welcome
-! [PING ME]  raskarkshitija2007@gmail.com
-```
-
----
-
-### ⚙️ TECH STACK
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css,git,github&theme=dark" />
-</p>
-<!-- Add/remove icons: https://skillicons.dev -->
-
----
-
-### 🎨 BEYOND CODE
-```
-
-┌─[ksh-0037@github]─[~/interests]
-└──╼ $ cat hobbies.txt
-
-  ✏️  Sketching
-  🔎  Exploring new tech, tools & ideas
-  📚  Currently a CSE student, always learning
-
-└──╼ $ _
-
-```
-
----
-<p align="left">
-  <a href="mailto:raskarkshitija2007@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=0d1117" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=0d1117" /></a>
-  <a href="https://twitter.com/YOUR_TWITTER" target="_blank"><img src="https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=x&logoColor=00ff41&labelColor=0d1117" /></a>
-</p>
+### 🔥 My streak
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+  <img src="https://streak-stats.demolab.com/?user=ksh-0037&theme=tokyonight&hide_border=true" alt="GitHub streak">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ksh-0037&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph">
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+</picture>
+
+### 📖 Flip through my sketchbook
+
+<details>
+<summary><b>Things you can try right now</b></summary>
+<br>
+
+| Sketch | What it does | Try it |
+|---|---|---|
+| 📩 **Spam Classifier** | TF-IDF + Logistic Regression, served with FastAPI | [Live demo](https://spam-classifier-klmy.onrender.com/) · [Code](https://github.com/ksh-0037/spam-classifier) |
+| 🎬 **Movie Recommender** | Genre similarity + weighted ratings, built with Flask | [Live demo](https://movie-recommender-2-rbrj.onrender.com/) · [Code](https://github.com/ksh-0037/movie-recommender) |
+
+<sub>Free hosting, so the first load can take about a minute.</sub>
+
+</details>
+
+---
+
+### 🎮 Mini game: can you beat my spam filter?
+
+Decide **spam or ham** (not spam), then click to check.
+
+<details><summary>1. "Congratulations! You've WON a free prize. Text CLAIM now!"</summary><br>🚨 <b>Spam.</b> Prize, urgency and a command to reply.</details>
+<details><summary>2. "Are we still meeting at the library at 5?"</summary><br>🥪 <b>Ham.</b> An ordinary plan between people.</details>
+<details><summary>3. "Your account is locked. Verify immediately at this link."</summary><br>🚨 <b>Spam.</b> Classic phishing pressure.</details>
+
+Now [paste your trickiest message into my model](https://spam-classifier-klmy.onrender.com/) and see if you can fool it.
+
+---
+
+### ✏️ How an idea leaves my notebook
+
+```mermaid
+flowchart LR
+  A[✏️ Sketch] --> B[🧪 Train] --> C[⚙️ API] --> D[🌍 Deploy] --> E[💬 Feedback] --> A
+```
+
+<p align="center"><a href="https://github.com/ksh-0037/ksh-0037/issues/new?title=A+doodle+for+your+sketchbook">📝 Leave a note in my sketchbook</a></p>
