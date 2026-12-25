@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.svg" width="100%" alt="Hi, I'm Kshitija. CSE student, AI/ML and full-stack, Pune."></p>
+<p align="center"><img src="./banner.jpg" width="100%" alt="Hi, I'm Kshitija. CSE student, AI/ML and full-stack, Pune."></p>
 
 
 ### 👩‍💻 About me
@@ -30,35 +30,6 @@ off_screen: [sketching, writing, reading, music]
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
 </picture>
-
-### 📖 Flip through my sketchbook
-
-<details>
-<summary><b>Things you can try right now</b></summary>
-<br>
-
-| Sketch | What it does | Try it |
-|---|---|---|
-| 📩 **Spam Classifier** | TF-IDF + Logistic Regression, served with FastAPI | [Live demo](https://spam-classifier-klmy.onrender.com/) · [Code](https://github.com/ksh-0037/spam-classifier) |
-| 🎬 **Movie Recommender** | Genre similarity + weighted ratings, built with Flask | [Live demo](https://movie-recommender-2-rbrj.onrender.com/) · [Code](https://github.com/ksh-0037/movie-recommender) |
-
-<sub>Free hosting, so the first load can take about a minute.</sub>
-
-</details>
-
----
-
-### 🎮 Mini game: can you beat my spam filter?
-
-Decide **spam or ham** (not spam), then click to check.
-
-<details><summary>1. "Congratulations! You've WON a free prize. Text CLAIM now!"</summary><br>🚨 <b>Spam.</b> Prize, urgency and a command to reply.</details>
-<details><summary>2. "Are we still meeting at the library at 5?"</summary><br>🥪 <b>Ham.</b> An ordinary plan between people.</details>
-<details><summary>3. "Your account is locked. Verify immediately at this link."</summary><br>🚨 <b>Spam.</b> Classic phishing pressure.</details>
-
-Now [paste your trickiest message into my model](https://spam-classifier-klmy.onrender.com/) and see if you can fool it.
-
----
 
 ### ✏️ How an idea leaves my notebook
 
