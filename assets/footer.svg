@@ -1,0 +1,7 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+  <rect x="8" y="8" width="984" height="134" rx="22" fill="#171321" stroke="#604477" stroke-width="2"/>
+  <path d="M55 75 H330 M670 75 H945" stroke="#9B7BC0" stroke-width="2"/>
+  <text x="500" y="65" text-anchor="middle" fill="#C9B6E4" font-family="Georgia,serif" font-size="27">Made with curiosity &amp; a little midnight magic.</text>
+  <text x="500" y="103" text-anchor="middle" fill="#F0DCC4" font-family="monospace" font-size="13" letter-spacing="3">CODE · CREATE · REPEAT</text>
+</svg>
