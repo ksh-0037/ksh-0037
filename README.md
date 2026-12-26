@@ -1,106 +1,281 @@
+
 <div align="center">
-<img src="assets/demon-slayer-banner.png" width="100%" alt="Demon Slayer Corps — Shinobu edition" />
-KSHITIJA RASKAR 🦋
-蟲柱 · THE BUTTERFLY DEVELOPER
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=C9A5EA&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+universe.;Learning+is+my+breathing+technique.;Turning+ideas+into+real+applications.;Think.+Build.+Learn.+Repeat." alt="Animated introduction" />
-Computer Science Student · AI/ML Explorer · Developer
-![GitHub](https://img.shields.io/badge/GitHub-8B6FCB?style=for-the-badge&logo=github&logoColor=white)
-![Profile Views](https://komarev.com/ghpvc/?username=ksh-0037&style=for-the-badge&color=8B6FCB&label=CORPS+VISITORS)
+
+# ☾ MIDNIGHT CAT
+
+### A little curiosity. A lot of code.
+
+**KSH** · Computer Science Engineering
+
+AI/ML · Full-Stack Development · Creative Coding
+
+`BUILDING` &nbsp; `LEARNING` &nbsp; `EXPLORING`
+
 </div>
+
 ---
-🦋 01 · THE SLAYER PROFILE
+
 <div align="center">
-<img src="assets/shinobu.png" width="240" alt="Shinobu-inspired artwork" />
-Favourite Hashira: Shinobu Kocho · Rank: Developer in Training
+
+## ━━━ THE HUMAN BEHIND THE KEYBOARD ━━━
+
+*Curious mind. Midnight coder. Professional cat admirer.*
+
 </div>
-Hello, fellow explorer! I'm Kshitija, a Computer Science student interested in turning ideas into applications people can try. I enjoy exploring technology, experimenting with ideas and continuously improving my development skills.
-🎓 Computer Science Engineering student.
-🤖 Exploring Artificial Intelligence and Machine Learning.
-💻 Building applications with Python and web technologies.
-🌐 Interested in full-stack development.
-🧩 Improving programming and problem-solving skills.
-✏️ Outside coding: sketching, reading, writing and music.
-> Stargazer by sketchbook, builder by keyboard. ✨
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### A little about me
+
+- 🎓 Computer Science Engineering student
+- 💻 Exploring AI/ML and Full-Stack Development
+- 🧩 Interested in problem-solving and building useful projects
+- 🌱 Learning something new with every project
+- ☕ Usually coding with a little curiosity and a lot of tabs open
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+### CURRENT MOOD
+
+☾
+
+**IN MY BUILDING ERA**
+
+`curious.exe`
+
+🐈‍⬛
+
+</td>
+</tr>
+</table>
+
 ---
-⚔️ 02 · BREATHING TECHNIQUES — TECH STACK
-Different techniques. One goal: becoming better every day.
-🌊 Water Breathing · Programming  
-![Python](https://img.shields.io/badge/Python-8B6FCB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-8B6FCB?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-8B6FCB?style=for-the-badge&logo=cplusplus&logoColor=white)
-🦋 Insect Breathing · AI & Machine Learning  
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-8B6FCB?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-8B6FCB?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-8B6FCB?style=for-the-badge&logo=numpy&logoColor=white)
-🔥 Flame Breathing · Web  
-![HTML5](https://img.shields.io/badge/HTML5-8B6FCB?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-8B6FCB?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-8B6FCB?style=for-the-badge&logo=javascript&logoColor=white)
-⚡ Thunder Breathing · Frameworks & Tools  
-![FastAPI](https://img.shields.io/badge/FastAPI-8B6FCB?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-8B6FCB?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-8B6FCB?style=for-the-badge&logo=streamlit&logoColor=white) ![Git](https://img.shields.io/badge/Git-8B6FCB?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-8B6FCB?style=for-the-badge&logo=github&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-8B6FCB?style=for-the-badge&logo=opengl&logoColor=white)
+
+<div align="center">
+
+## ━━━ THE TOOLKIT ━━━
+
+*Things I use to turn ideas into reality.*
+
+### LANGUAGES
+
+<img src="https://img.shields.io/badge/Java-B9A6D3?style=for-the-badge&logo=openjdk&logoColor=211B2B" />
+<img src="https://img.shields.io/badge/C++-B9A6D3?style=for-the-badge&logo=cplusplus&logoColor=211B2B" />
+<img src="https://img.shields.io/badge/Python-B9A6D3?style=for-the-badge&logo=python&logoColor=211B2B" />
+
+### WEB DEVELOPMENT
+
+<img src="https://img.shields.io/badge/HTML-F0DCC4?style=for-the-badge&logo=html5&logoColor=211B2B" />
+<img src="https://img.shields.io/badge/CSS-F0DCC4?style=for-the-badge&logo=css3&logoColor=211B2B" />
+<img src="https://img.shields.io/badge/JavaScript-F0DCC4?style=for-the-badge&logo=javascript&logoColor=211B2B" />
+
+### TOOLS & TECHNOLOGIES
+
+<img src="https://img.shields.io/badge/Git-8F78B5?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-8F78B5?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-8F78B5?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+
+</div>
+
 ---
-🏯 03 · THE MISSION ARCHIVE
-🦋 MISSION 01 — SPAM CLASSIFIER
-A machine-learning web application that classifies text messages as spam or ham.
-TF-IDF text feature extraction.
-Logistic Regression classification.
-FastAPI prediction endpoint and web interface.
-Repository documentation reports 98% accuracy on its test set of 1,115 messages.
-![Python](https://img.shields.io/badge/Python-8B6FCB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-8B6FCB?style=flat-square&logo=fastapi&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-8B6FCB?style=flat-square&logo=scikitlearn&logoColor=white)
-Repository ↗
-🌸 MISSION 02 — MOVIE RECOMMENDER
-A movie recommendation application that finds similar movies using genre information and rating-based ranking.
-Genre-based similarity with CountVectorizer and cosine similarity.
-Weighted rating-based ranking.
-Flask application and recommendation interface.
-![Python](https://img.shields.io/badge/Python-8B6FCB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-8B6FCB?style=flat-square&logo=flask&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-8B6FCB?style=flat-square&logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-8B6FCB?style=flat-square&logo=scikitlearn&logoColor=white)
-Repository ↗ · Live demo ↗
-🤖 MISSION 03 — AI ASSISTANT
-A public Python project repository with application and agent-related modules. Detailed project documentation is still being developed.
-Repository ↗
-💻 MISSION 04 — PERSONAL PORTFOLIO
-A personal portfolio website project built with HTML.
-Repository ↗
+
+<div align="center">
+
+## ━━━ SELECTED WORKS ━━━
+
+*Small experiments, practical ideas, and things I've built.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 · Spam Classifier
+
+**A machine learning project**
+
+Classifies messages as spam or legitimate using TF-IDF and Logistic Regression.
+
+`Python` `ML` `FastAPI`
+
+</td>
+<td width="50%" valign="top">
+
+### 02 · Movie Recommender
+
+**A recommendation system**
+
+Suggests similar movies using text vectorization and cosine similarity.
+
+`Python` `Flask` `ML`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 · MediChat
+
+**A project in my portfolio**
+
+An exploration of technology and healthcare.
+
+`Project`
+
+</td>
+<td width="50%" valign="top">
+
+### 04 · NutriMess Pro
+
+**A project in my portfolio**
+
+A project focused on nutrition and mess-related needs.
+
+`Project`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+*More experiments are brewing in the den...* 🐈‍⬛
+
+</div>
+
 ---
-📊 04 · DEMON SLAYER TRAINING RECORD
+
+
+---
+
+
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ksh-0037&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=C4A7E8&icon_color=E6A8D7&text_color=E8DFF0" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ksh-0037&layout=compact&hide_border=true&bg_color=0D0B12&title_color=C4A7E8&text_color=E8DFF0" width="49%" alt="Most used languages" />
-<br />
-<img src="https://streak-stats.demolab.com?user=ksh-0037&hide_border=true&background=0D0B12&ring=C4A7E8&fire=E6A8D7&currStreakLabel=C4A7E8&sideLabels=C4A7E8&dates=AAAAAA" width="85%" alt="GitHub contribution streak" />
+
+## ━━━ THE ACTIVITY LOG ━━━
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=ksh-0037&show_icons=true&hide_border=true&bg_color=171321&title_color=C9B6E4&text_color=F0E8F7&icon_color=B9A6D3" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=ksh-0037&layout=compact&hide_border=true&bg_color=171321&title_color=C9B6E4&text_color=F0E8F7" />
+
 </div>
-🐍 05 · CONTRIBUTION SNAKE
+
 <div align="center">
-<img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
-</div>
-🏆 06 · HASHIRA ACHIEVEMENTS
+
+
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ksh-0037&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" alt="GitHub trophies" />
+
+## ━━━ THE MIDNIGHT STREAK ━━━
+
+*Consistency is built one commit at a time.*
+
+
+<img
+  src="https://streak-stats.demolab.com?user=ksh-0037&hide_border=true&background=171321&ring=C9B6E4&fire=F0DCC4&currStreakNum=F0E8F7&sideNums=F0E8F7&currStreakLabel=C9B6E4&sideLabels=F0E8F7&dates=A99ABF&stroke=8F78B5"
+  alt="GitHub contribution streak"
+  width="75%"
+/>
+
+
+<br/>
+
+<sub>☾ One day, one commit, one step forward.</sub>
+
 </div>
-🌸 07 · THE HASHIRA CIRCLE
+
+---
+
+
 <div align="center">
-<img src="assets/hashira-gallery.png" width="100%" alt="Demon Slayer character gallery" />
+
+## ━━━━━━━━━ THE TROPHY CABINET ━━━━━━━━━
+
+*Every project is a milestone. Every skill, a new level.*
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🏆
+
+**THE BUILDER**
+
+<sub>Turning ideas into working projects.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### 🧠
+
+**THE EXPLORER**
+
+<sub>Experimenting with AI & machine learning.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### 💻
+
+**THE CODER**
+
+<sub>Learning through Java, C++ & Python.</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+### 🌙
+
+**THE NIGHT OWL**
+
+<sub>Curiosity doesn't follow a schedule.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### 🧩
+
+**THE PROBLEM SOLVER**
+
+<sub>One challenge at a time.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### 🚀
+
+**THE WORK IN PROGRESS**
+
+<sub>Always learning. Always building.</sub>
+
+</td>
+</tr>
+</table>
+
+<sub>☾ COLLECTING EXPERIENCES, NOT JUST BADGES.</sub>
+
 </div>
-Character	Inspiration
-🦋 Shinobu	Curiosity and precision
-🌊 Giyu	Consistency
-🔥 Rengoku	Passion
-🌊 Tanjiro	Persistence
-🎋 Nezuko	Resilience
-⚡ Zenitsu	Hidden potential
-🐗 Inosuke	Experimentation
-🌫️ Muichiro	Focus
-💗 Mitsuri	Creativity
-🐍 Obanai	Attention to detail
-💎 Tengen	Originality
-💪 Gyomei	Patience
-🦋 Kanao	Observation and growth
-🌙 08 · CURRENT TRAINING ARC
-[ ] Strengthen DSA and problem-solving.
-[ ] Improve Java and OOP fundamentals.
-[ ] Explore React and full-stack development.
-[ ] Build more AI-powered applications.
-[ ] Improve project documentation.
-[ ] Start contributing to open source.
-💜 09 · BEYOND THE CODE
-Sketching · Reading · Writing · Music · Anime · Exploring emerging technologies
+
+---
+
+
+---
+
 <div align="center">
-<img src="assets/butterfly-divider.png" width="85%" alt="Butterfly divider" />
-![GitHub](https://img.shields.io/badge/GITHUB-8B6FCB?style=for-the-badge&logo=github&logoColor=white)
-Keep learning. Keep creating. Keep flying. 🦋
-<img src="assets/wisteria-footer.png" width="240" alt="Wisteria night illustration" />
+
+## ━━━━━━━━━ THE MIDNIGHT TRAIL ━━━━━━━━━
+
+*Every square tells a little story.*
+
+<img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/github-contribution-grid-snake-dark.svg"
+width="100%" alt="GitHub contribution snake" />
+
 </div>
+
+---
+
+
