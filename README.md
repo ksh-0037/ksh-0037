@@ -56,23 +56,56 @@ AI/ML · Full-Stack Development · Creative Coding
 
 *Things I use to turn ideas into reality.*
 
-### LANGUAGES
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="30%">
+
+**1. LANGUAGES**
+
+</td>
+<td align="center">
 
 <img src="https://img.shields.io/badge/Java-B9A6D3?style=for-the-badge&logo=openjdk&logoColor=211B2B" />
 <img src="https://img.shields.io/badge/C++-B9A6D3?style=for-the-badge&logo=cplusplus&logoColor=211B2B" />
 <img src="https://img.shields.io/badge/Python-B9A6D3?style=for-the-badge&logo=python&logoColor=211B2B" />
 
-### WEB DEVELOPMENT
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**2. WEB DEVELOPMENT**
+
+</td>
+<td align="center">
 
 <img src="https://img.shields.io/badge/HTML-F0DCC4?style=for-the-badge&logo=html5&logoColor=211B2B" />
 <img src="https://img.shields.io/badge/CSS-F0DCC4?style=for-the-badge&logo=css3&logoColor=211B2B" />
 <img src="https://img.shields.io/badge/JavaScript-F0DCC4?style=for-the-badge&logo=javascript&logoColor=211B2B" />
 
-### TOOLS & TECHNOLOGIES
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**3. TOOLS & TECHNOLOGIES**
+
+</td>
+<td align="center">
 
 <img src="https://img.shields.io/badge/Git-8F78B5?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-8F78B5?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/VS_Code-8F78B5?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+
+
+</td>
+</tr>
+</table>
+
+</div>
 
 </div>
 
