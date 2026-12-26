@@ -32,7 +32,6 @@
 
 ---
 
-
 ### HEY, I'M KSHitija ! <div align="right">
   <img src="./assets/cat-peeking.svg" width="60" alt="Peeking pixel cat"/>
 </div>
