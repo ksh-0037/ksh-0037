@@ -5,8 +5,9 @@
   <img src="./midnight-cat-banner.png" width="100%" alt="Midnight Cat Developer Banner"/>
 </div>
 
----
-
+<div align="center">
+  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+</div>
 
 <div align="center">
 
@@ -16,10 +17,21 @@
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+</div>
 
 
+<div align="center">
+
+**KSH** &nbsp; · &nbsp; COMPUTER SCIENCE ENGINEERING
+
+`JAVA` &nbsp; `C++` &nbsp; `PYTHON` &nbsp; `AI / ML` &nbsp; `FULL-STACK`
+
+</div>
+
 ---
+
 
 ### THE HUMAN BEHIND THE KEYBOARD
 
@@ -98,7 +110,9 @@ I enjoy solving problems, experimenting with new technologies, and learning some
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+</div>
 
 <div align="center">
   <img src="./assets/projects-panel.svg" width="100%" alt="Selected Works — The Build Archive"/>
@@ -169,7 +183,9 @@ A project focused on nutrition and mess-related needs.
 </div>
 
 
----
+<div align="center">
+  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+</div>
 
 
 <div align="center">
@@ -197,7 +213,9 @@ A project focused on nutrition and mess-related needs.
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+</div>
 
 
 ## ━━━ THE MIDNIGHT STREAK ━━━
@@ -218,10 +236,10 @@ A project focused on nutrition and mess-related needs.
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+</div>
 
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Made with curiosity and a little midnight magic"/>
 </div>
-
----
