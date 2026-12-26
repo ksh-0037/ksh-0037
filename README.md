@@ -22,19 +22,17 @@
 
 <div align="center">
 
-<img src="assets/shinobu.png" width="260" alt="Shinobu inspired profile mascot"/>
+<img src="assets/demon-slayer-banner.png"
+     width="100%"
+     alt="Demon Slayer Corps - Shinobu Edition"/>
 
-### 蟲柱 — THE BUTTERFLY HASHIRA
+<br/>
 
-**Name:** Kshitija SR
+# 🦋 KSHITIJA RASKAR
 
-**Rank:** Developer in Training
+### 蟲柱 — THE BUTTERFLY DEVELOPER
 
-**Affiliation:** Computer Science Engineering
-
-**Interests:** AI/ML · Full-Stack Development · Problem Solving
-
-**Favourite Hashira:** Shinobu Kocho 🦋
+AI/ML • COMPUTER SCIENCE • FULL-STACK DEVELOPMENT
 
 </div>
 
