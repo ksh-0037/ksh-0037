@@ -33,7 +33,9 @@
 ---
 
 
-### HEY, I'M KSHitija ! 
+### HEY, I'M KSHitija ! <div align="right">
+  <img src="./assets/cat-peeking.svg" width="60" alt="Peeking pixel cat"/>
+</div>
 
 A CSE student who likes building things, figuring out how stuff works, and occasionally spending way too much time fixing one tiny bug.
 
@@ -260,7 +262,9 @@ A project focused on nutrition and mess-related needs.
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-F0DCC4?style=for-the-badge&logo=gmail&logoColor=171321)](mailto:raskarkshitija2007@gmail.com)
 
 ---
-
+<div align="center">
+  <img src="./assets/cat-sleeping.svg" width="65" alt="Sleeping pixel cat"/>
+</div>
 
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Made with curiosity and a little midnight magic"/>
