@@ -17,15 +17,11 @@ AI/ML · Full-Stack Development · Creative Coding
 
 <div align="center">
 
-## ━━━ THE HUMAN BEHIND THE KEYBOARD ━━━
-
-*Curious mind. Midnight coder. Professional cat admirer.*
-
+<div align="center">
+  <img src="./assets/about-panel.svg" width="100%" alt="About me"/>
 </div>
 
-<table>
-<tr>
-<td width="65%" valign="top">
+---
 
 ### A little about me
 
