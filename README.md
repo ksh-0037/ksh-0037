@@ -1,9 +1,12 @@
 
 <div align="center">
 
-# ☾ MIDNIGHT CAT
+<div align="center">
+  <img src="./midnight-cat-banner.png" width="100%" alt="Midnight Cat Developer Banner"/>
+</div>
 
-### A little curiosity. A lot of code.
+---
+
 
 **KSH** · Computer Science Engineering
 
