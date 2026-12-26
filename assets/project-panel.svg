@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#49345F"/>
+      <stop offset="100%" stop-color="#171321"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="984" height="164" rx="24" fill="url(#night)" stroke="#9B7BC0" stroke-width="3"/>
+  <path d="M820 8 L992 8 L992 172 L880 172" fill="none" stroke="#604477" stroke-width="2"/>
+  <text x="48" y="72" fill="#F0DCC4" font-family="monospace" font-size="15" letter-spacing="4">03 / THE BUILD ARCHIVE</text>
+  <text x="48" y="122" fill="#F0E8F7" font-family="Georgia,serif" font-size="43" font-weight="bold">SELECTED WORKS</text>
+  <text x="950" y="145" text-anchor="end" fill="#C9B6E4" font-family="monospace" font-size="13">IDEAS → CODE → REALITY</text>
+</svg>
