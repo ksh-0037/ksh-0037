@@ -1,39 +1,37 @@
-<p align="center"><img src="./space.svg" width="100%" alt="Pilot Kshitija, mission control"></p>
+<p align="center"><img src="./hero.svg" width="100%" alt="Kshitija Raskar: CSE student, AI/ML and full-stack"></p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&color=7FE7FF&center=true&vCenter=true&width=600&lines=Systems+online...;Fuel%3A+Python;Side+mission%3A+sketching" alt="Systems online"></p>
+<p align="center"><a href="https://www.linkedin.com/in/kshitija-raskar-7b6560315"><img src="https://img.shields.io/badge/LinkedIn-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="LinkedIn"></a> <a href="mailto:raskarkshitija2007@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Gmail"></a></p>
 
-<p align="center"><img src="./h-pilot.svg" width="100%" alt="Pilot profile"></p>
+<h3 align="center">About me</h3>
 
-| System | Status |
-|---|---|
-| Crew | CSE student, 2nd year |
-| Route | AI/ML + full-stack |
-| Past mission | AI internship at CodeAlpha |
-| Off-duty | sketching, writing, music |
+Hi, I'm KSH! I'm a second-year Computer Science student at MIT Academy of Engineering. I like turning ideas into apps people can try. Off screen, I sketch, read, write and listen to music.
 
-<p align="center"><img src="./h-ship.svg" width="100%" alt="Ship systems"></p>
-<p align="center"><img src="./orbit.svg" width="100%" alt="Skills in orbit: Python, Java, JavaScript, FastAPI, Flask, HTML, Git, scikit-learn, pandas; learning Docker and Kubernetes"></p>
+<h3 align="center">Skills</h3>
 
-<p align="center"><img src="./h-board.svg" width="100%" alt="Mission board"></p>
+<p align="center"><img src="./skills.svg" width="100%" alt="Python, Java, JavaScript, HTML, scikit-learn, pandas, FastAPI, Flask, Git. Learning Docker, Kubernetes, agentic AI and RAG"></p>
 
-<details><summary>🚀 Next planet: containers</summary><br>Learning Docker and Kubernetes.</details>
-<details><summary>🤖 Deep space: smart agents</summary><br>Exploring agentic AI and RAG.</details>
-<details><summary>🔥 Daily: keep the engine running</summary><br>Commit something real.</details>
+<h3 align="center">Projects</h3>
 
-<p align="center"><img src="./h-log.svg" width="100%" alt="Flight log"></p>
+<details><summary><b>Spam Classifier</b></summary><br>Sorts SMS messages into spam or not spam using TF-IDF and Logistic Regression, served with FastAPI.<br><a href="https://spam-classifier-klmy.onrender.com/">Live demo</a> · <a href="https://github.com/ksh-0037/spam-classifier">Code</a></details>
+<details><summary><b>Movie Recommender</b></summary><br>Flask app that suggests movies using genre similarity and weighted ratings.<br><a href="https://movie-recommender-2-rbrj.onrender.com/">Live demo</a> · <a href="https://github.com/ksh-0037/movie-recommender">Code</a></details>
+<details><summary><b>MediChat</b></summary><br>Streamlit healthcare chatbot using Meta LLaMA 3.1-8B-Instruct.</details>
+<details><summary><b>NutriMess Pro</b></summary><br>Streamlit student nutrition and mess management tool.</details>
+
+<h3 align="center">Certifications · Cisco Networking Academy</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ksh-0037&theme=tokyonight&hide_border=true&background=060B1F&ring=7FE7FF&fire=FFC83D" alt="GitHub streak">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ksh-0037&bg_color=060b1f&color=7fe7ff&line=ff8fc7&point=ffc83d&hide_border=true&area=true" width="100%" alt="Contribution activity graph">
+<img src="https://img.shields.io/badge/Python%20Essentials%201-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Python Essentials 1">
+<img src="https://img.shields.io/badge/Python%20Essentials%202-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Python Essentials 2">
+<img src="https://img.shields.io/badge/JavaScript%20Essentials%201-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="JavaScript Essentials 1">
+<img src="https://img.shields.io/badge/JavaScript%20Essentials%202-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="JavaScript Essentials 2">
+<img src="https://img.shields.io/badge/Introduction%20to%20Modern%20AI-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Introduction to Modern AI">
+<img src="https://img.shields.io/badge/Data%20Analytics%20Essentials-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Data Analytics Essentials">
+<img src="https://img.shields.io/badge/Find%20Insights%20with%20AI-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Find Insights with AI">
+<img src="https://img.shields.io/badge/Introduction%20to%20Cybersecurity-0A0F12?style=for-the-badge&labelColor=0A0F12&color=00E5C0" alt="Introduction to Cybersecurity">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
-</picture>
+<h3 align="center">Activity</h3>
 
-<p align="center"><img src="./h-comms.svg" width="100%" alt="Open a channel"></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=ksh-0037&background=0A0F12&border=00E5C0&ring=00E5C0&fire=00E5C0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5C0&sideLabels=00E5C0&dates=8B949E&stroke=00E5C0" alt="GitHub streak"></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/kshitija-raskar-7b6560315"><img src="https://img.shields.io/badge/LinkedIn-Kshitija%20Raskar-0A66C2?style=for-the-badge" alt="Connect with me on LinkedIn"></a></p>
-
-<p align="center"><a href="https://github.com/ksh-0037/ksh-0037/issues/new?title=A+doodle+for+your+sketchbook">📝 Send a transmission</a></p>
+<img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
