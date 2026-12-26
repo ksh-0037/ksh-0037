@@ -1,0 +1,25 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="55" viewBox="0 0 1000 55">
+  <rect width="1000" height="55" fill="none"/>
+  <g fill="#C9B6E4">
+    <circle cx="120" cy="27" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="260" cy="15" r="2.5">
+      <animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="35" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="580" cy="18" r="2.5">
+      <animate attributeName="opacity" values="1;.2;1" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="740" cy="32" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="20" r="2.5">
+      <animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <path d="M180 27 H820" stroke="#604477" stroke-width="1" opacity=".7"/>
+</svg>
