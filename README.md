@@ -8,44 +8,30 @@
 ---
 
 
-**KSH** · Computer Science Engineering
+<div align="center">
 
-AI/ML · Full-Stack Development · Creative Coding
-
-`BUILDING` &nbsp; `LEARNING` &nbsp; `EXPLORING`
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=C9B6E4&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Exploring+AI+%26+Machine+Learning;Building+Full-Stack+Projects;Learning+Something+New+Every+Day" alt="Typing introduction"/>
+</a>
 
 </div>
 
 ---
 
-<div align="center">
-
-<div align="center">
-  <img src="./assets/about-panel.svg" width="100%" alt="About me"/>
-</div>
 
 ---
 
-### A little about me
+### THE HUMAN BEHIND THE KEYBOARD
 
-- 🎓 Computer Science Engineering student
-- 💻 Exploring AI/ML and Full-Stack Development
-- 🧩 Interested in problem-solving and building useful projects
-- 🌱 Learning something new with every project
-- ☕ Usually coding with a little curiosity and a lot of tabs open
+Hey, I'm **KSH** - a Computer Science Engineering student with a curiosity for how things work and a passion for building things that make sense.
 
-</td>
-<td width="35%" align="center" valign="middle">
+I'm exploring the world of **DevOps, AI/ML, and full-stack engineering**, turning concepts into projects and ideas into working solutions.
 
-### CURRENT MOOD
+I enjoy solving problems, experimenting with new technologies, and learning something beyond my comfort zone.
 
-☾
+**Currently focused on:** Strengthening my fundamentals, building meaningful projects, and becoming a better engineer—one commit at a time.
 
-**IN MY BUILDING ERA**
-
-`curious.exe`
-
-🐈‍⬛
+`LEARN · BUILD · EXPERIMENT · REPEAT`
 
 </td>
 </tr>
