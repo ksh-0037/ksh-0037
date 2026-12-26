@@ -112,71 +112,72 @@ AI/ML · Full-Stack Development · Creative Coding
 ---
 
 <div align="center">
-
-## ━━━ SELECTED WORKS ━━━
-
-*Small experiments, practical ideas, and things I've built.*
-
+  <img src="./assets/projects-panel.svg" width="100%" alt="Selected Works — The Build Archive"/>
 </div>
+
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 · Spam Classifier
+### 01 / SPAM CLASSIFIER
 
-**A machine learning project**
+**Machine Learning Project**
 
 Classifies messages as spam or legitimate using TF-IDF and Logistic Regression.
 
 `Python` `ML` `FastAPI`
 
+[VIEW PROJECT ↗](PASTE_EXISTING_SPAM_CLASSIFIER_LINK)
+
 </td>
 <td width="50%" valign="top">
 
-### 02 · Movie Recommender
+### 02 / MOVIE RECOMMENDER
 
-**A recommendation system**
+**Recommendation System**
 
 Suggests similar movies using text vectorization and cosine similarity.
 
 `Python` `Flask` `ML`
+
+[VIEW PROJECT ↗](PASTE_EXISTING_MOVIE_RECOMMENDER_LINK)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 · MediChat
+### 03 / MEDICHAT
 
-**A project in my portfolio**
+**Healthcare Project**
 
 An exploration of technology and healthcare.
 
 `Project`
 
+[VIEW PROJECT ↗](PASTE_EXISTING_MEDICHAT_LINK)
+
 </td>
 <td width="50%" valign="top">
 
-### 04 · NutriMess Pro
+### 04 / NUTRIMESS PRO
 
-**A project in my portfolio**
+**Nutrition Project**
 
 A project focused on nutrition and mess-related needs.
 
 `Project`
 
+[VIEW PROJECT ↗](PASTE_EXISTING_NUTRIMESS_LINK)
+
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-*More experiments are brewing in the den...* 🐈‍⬛
-
 </div>
-
----
 
 
 ---
@@ -306,5 +307,7 @@ width="100%" alt="GitHub contribution snake" />
 </div>
 
 ---
-
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Made with curiosity and a little midnight magic"/>
+</div>
 
