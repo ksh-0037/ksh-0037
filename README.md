@@ -33,17 +33,33 @@
 ---
 
 
-### THE HUMAN BEHIND THE KEYBOARD
+### HEY, I'M KSHitija ! 
 
-Hey, I'm **KSH** - a Computer Science Engineering student with a curiosity for how things work and a passion for building things that make sense.
+A CSE student who likes building things, figuring out how stuff works, and occasionally spending way too much time fixing one tiny bug.
 
-I'm exploring the world of **DevOps, AI/ML, and full-stack engineering**, turning concepts into projects and ideas into working solutions.
+I'm exploring **DevOps, AI/ML, and full-stack development**, one project and one new concept at a time.
 
-I enjoy solving problems, experimenting with new technologies, and learning something beyond my comfort zone.
+I enjoy experimenting with ideas, solving problems, and learning things that make me think, *"Wait, that's actually pretty cool."*
 
-**Currently focused on:** Strengthening my fundamentals, building meaningful projects, and becoming a better engineer—one commit at a time.
+**Currently:** Coding, creating, learning, and collecting a few more GitHub commits along the way.
 
+`LESS TALK. MORE BUILDING.`
 `LEARN · BUILD · EXPERIMENT · REPEAT`
+
+
+<div align="center">
+
+### CURRENTLY IN MY TAB BAR
+
+| | |
+|---|---|
+| **Learning** | Java, DSA & problem solving |
+| **Exploring** | AI/ML & full-stack development |
+| **Building** | Projects that turn ideas into reality |
+| **On repeat** | Debug → Fix → Break → Repeat |
+
+</div>
+
 
 </td>
 </tr>
@@ -205,18 +221,13 @@ A project focused on nutrition and mess-related needs.
 
 <div align="center">
 
-## ━━━━━━━━━ THE MIDNIGHT TRAIL ━━━━━━━━━
+## ━━━━━ THE MIDNIGHT TRAIL ━━━━━
 
 *Every square tells a little story.*
 
 <img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake.svg" alt="Midnight Cat contribution snake" width="100%"/>
 
 </div>
-
-<div align="center">
-  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
-</div>
-
 
 ## ━━━ THE MIDNIGHT STREAK ━━━
 
@@ -236,9 +247,20 @@ A project focused on nutrition and mess-related needs.
 
 </div>
 
+
 <div align="center">
-  <img src="./assets/stars.svg" width="85%" alt="Animated star divider"/>
+
+## ━━━━━━━━━ LET'S CONNECT ━━━━━━━━━
+
+*Good conversations often lead to great ideas.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-C9B6E4?style=for-the-badge&logo=linkedin&logoColor=171321)](https://www.linkedin.com/in/kshitija-raskar-7b6560315)
 </div>
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-F0DCC4?style=for-the-badge&logo=gmail&logoColor=171321)](mailto:raskarkshitija2007@gmail.com)
+
+---
+
 
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Made with curiosity and a little midnight magic"/>
