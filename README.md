@@ -195,8 +195,21 @@ A project focused on nutrition and mess-related needs.
 
 <div align="center">
 
+<div align="center">
+
 
 <div align="center">
+
+## ━━━━━━━━━ THE MIDNIGHT TRAIL ━━━━━━━━━
+
+*Every square tells a little story.*
+
+<img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/snake.svg" alt="Midnight Cat contribution snake" width="100%"/>
+
+</div>
+
+---
+
 
 ## ━━━ THE MIDNIGHT STREAK ━━━
 
@@ -292,21 +305,6 @@ A project focused on nutrition and mess-related needs.
 
 ---
 
-
----
-
-<div align="center">
-
-## ━━━━━━━━━ THE MIDNIGHT TRAIL ━━━━━━━━━
-
-*Every square tells a little story.*
-
-<img src="https://raw.githubusercontent.com/ksh-0037/ksh-0037/output/github-contribution-grid-snake-dark.svg"
-width="100%" alt="GitHub contribution snake" />
-
-</div>
-
----
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Made with curiosity and a little midnight magic"/>
 </div>
