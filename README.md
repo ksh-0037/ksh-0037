@@ -61,11 +61,6 @@ I enjoy experimenting with ideas, solving problems, and learning things that mak
 
 </div>
 
-
-</td>
-</tr>
-</table>
-
 ---
 
 <div align="center">
@@ -73,7 +68,6 @@ I enjoy experimenting with ideas, solving problems, and learning things that mak
 ## ━━━ THE TOOLKIT ━━━
 
 *Things I use to turn ideas into reality.*
-
 
 <div align="center">
 
@@ -121,6 +115,25 @@ I enjoy experimenting with ideas, solving problems, and learning things that mak
 
 </td>
 </tr>
+
+<tr>
+<td align="center">
+
+**4. AI / ML & BACKEND**
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/scikit--learn-C9B6E4?style=for-the-badge&logo=scikitlearn&logoColor=211B2B" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/pandas-C9B6E4?style=for-the-badge&logo=pandas&logoColor=211B2B" alt="pandas" />
+<img src="https://img.shields.io/badge/FastAPI-C9B6E4?style=for-the-badge&logo=fastapi&logoColor=211B2B" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-C9B6E4?style=for-the-badge&logo=flask&logoColor=211B2B" alt="Flask" />
+<img src="https://img.shields.io/badge/Gemini_API-C9B6E4?style=for-the-badge&logo=googlegemini&logoColor=211B2B" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Render-C9B6E4?style=for-the-badge&logo=render&logoColor=211B2B" alt="Render" />
+
+</td>
+</tr>
+
 </table>
 
 </div>
@@ -150,7 +163,7 @@ Classifies messages as spam or legitimate using TF-IDF and Logistic Regression.
 
 `Python` `ML` `FastAPI`
 
-[VIEW PROJECT ↗](PASTE_EXISTING_SPAM_CLASSIFIER_LINK)
+[VIEW PROJECT ↗](https://github.com/ksh-0037/spam-classifier)
 
 </td>
 <td width="50%" valign="top">
@@ -163,7 +176,7 @@ Suggests similar movies using text vectorization and cosine similarity.
 
 `Python` `Flask` `ML`
 
-[VIEW PROJECT ↗](PASTE_EXISTING_MOVIE_RECOMMENDER_LINK)
+[VIEW PROJECT ↗](https://github.com/ksh-0037/movie-recommender)
 
 </td>
 </tr>
@@ -176,9 +189,6 @@ Suggests similar movies using text vectorization and cosine similarity.
 
 An exploration of technology and healthcare.
 
-`Project`
-
-[VIEW PROJECT ↗](PASTE_EXISTING_MEDICHAT_LINK)
 
 </td>
 <td width="50%" valign="top">
@@ -189,15 +199,28 @@ An exploration of technology and healthcare.
 
 A project focused on nutrition and mess-related needs.
 
-`Project`
 
-[VIEW PROJECT ↗](PASTE_EXISTING_NUTRIMESS_LINK)
+</td>
+</tr>
+
+</div>
+
+<tr>
+<td colspan="2" valign="top">
+
+### 05 / AI ASSISTANT
+
+**Agentic AI Project**
+
+A Gemini-powered agent that uses my spam classifier and movie recommender as tools.
+
+`Python` `Gemini API` `FastAPI`
+
+[VIEW PROJECT ↗](https://github.com/ksh-0037/ai-assistant)
 
 </td>
 </tr>
 </table>
-
-</div>
 
 
 <div align="center">
