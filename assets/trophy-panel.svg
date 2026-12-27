@@ -1,0 +1,33 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#604477"/>
+      <stop offset="48%" stop-color="#302442"/>
+      <stop offset="100%" stop-color="#171321"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="984" height="164" rx="18"
+        fill="url(#panel)" stroke="#9B7BC0" stroke-width="2"/>
+
+  <text x="52" y="65" fill="#F0DCC4"
+        font-family="monospace" font-size="13" letter-spacing="4">
+    04 / THE MILESTONE ARCHIVE
+  </text>
+
+  <text x="48" y="112" fill="#F0E8F7"
+        font-family="Georgia,serif" font-size="43">
+    TROPHY CABINET
+  </text>
+
+  <text x="52" y="137" fill="#C9B6E4"
+        font-family="monospace" font-size="12" letter-spacing="2">
+    PROGRESS OVER PERFECTION
+  </text>
+
+  <text x="948" y="158" text-anchor="end"
+        fill="#C9B6E4" font-family="monospace" font-size="11">
+    COLLECTING LITTLE WINS
+  </text>
+</svg>

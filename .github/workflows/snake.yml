@@ -1,12 +1,16 @@
+
 name: snake
+
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches: [main]
+
 permissions:
   contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -15,8 +19,9 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=C9B6E4&color_dots=171321,302442,604477,9B7BC0,F0DCC4
+            dist/snake-dark.svg?color_snake=F0DCC4&color_dots=171321,302442,604477,9B7BC0,C9B6E4
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
