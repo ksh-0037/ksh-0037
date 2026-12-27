@@ -73,67 +73,50 @@ I enjoy experimenting with ideas, solving problems, and learning things that mak
 
 <table>
 <tr>
-<td align="center" width="30%">
-
-**1. LANGUAGES**
-
-</td>
+<td align="center" width="30%"><b>1. LANGUAGES</b></td>
 <td align="center">
-
-<img src="https://img.shields.io/badge/Java-B9A6D3?style=for-the-badge&logo=openjdk&logoColor=211B2B" />
-<img src="https://img.shields.io/badge/C++-B9A6D3?style=for-the-badge&logo=cplusplus&logoColor=211B2B" />
-<img src="https://img.shields.io/badge/Python-B9A6D3?style=for-the-badge&logo=python&logoColor=211B2B" />
-
+<img src="https://img.shields.io/badge/C-B9A6D3?style=for-the-badge&logo=c&logoColor=211B2B" alt="C" />
+<img src="https://img.shields.io/badge/C++-B9A6D3?style=for-the-badge&logo=cplusplus&logoColor=211B2B" alt="C++" />
+<img src="https://img.shields.io/badge/Java-B9A6D3?style=for-the-badge&logo=openjdk&logoColor=211B2B" alt="Java" />
+<img src="https://img.shields.io/badge/Python-B9A6D3?style=for-the-badge&logo=python&logoColor=211B2B" alt="Python" />
 </td>
 </tr>
 <tr>
+<td align="center"><b>2. WEB DEVELOPMENT</b></td>
 <td align="center">
-
-**2. WEB DEVELOPMENT**
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/HTML-F0DCC4?style=for-the-badge&logo=html5&logoColor=211B2B" />
-<img src="https://img.shields.io/badge/CSS-F0DCC4?style=for-the-badge&logo=css3&logoColor=211B2B" />
-<img src="https://img.shields.io/badge/JavaScript-F0DCC4?style=for-the-badge&logo=javascript&logoColor=211B2B" />
-
+<img src="https://img.shields.io/badge/HTML-F0DCC4?style=for-the-badge&logo=html5&logoColor=211B2B" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-F0DCC4?style=for-the-badge&logo=css3&logoColor=211B2B" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F0DCC4?style=for-the-badge&logo=javascript&logoColor=211B2B" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-F0DCC4?style=for-the-badge&logo=react&logoColor=211B2B" alt="React" />
 </td>
 </tr>
 <tr>
+<td align="center"><b>3. AI / ML & DATA</b></td>
 <td align="center">
-
-**3. TOOLS & TECHNOLOGIES**
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/Git-8F78B5?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-8F78B5?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-8F78B5?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-
-**4. AI / ML & BACKEND**
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/scikit--learn-C9B6E4?style=for-the-badge&logo=scikitlearn&logoColor=211B2B" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/NumPy-C9B6E4?style=for-the-badge&logo=numpy&logoColor=211B2B" alt="NumPy" />
 <img src="https://img.shields.io/badge/pandas-C9B6E4?style=for-the-badge&logo=pandas&logoColor=211B2B" alt="pandas" />
-<img src="https://img.shields.io/badge/FastAPI-C9B6E4?style=for-the-badge&logo=fastapi&logoColor=211B2B" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-C9B6E4?style=for-the-badge&logo=flask&logoColor=211B2B" alt="Flask" />
-<img src="https://img.shields.io/badge/Gemini_API-C9B6E4?style=for-the-badge&logo=googlegemini&logoColor=211B2B" alt="Gemini API" />
-<img src="https://img.shields.io/badge/Render-C9B6E4?style=for-the-badge&logo=render&logoColor=211B2B" alt="Render" />
-
+<img src="https://img.shields.io/badge/scikit--learn-C9B6E4?style=for-the-badge&logo=scikitlearn&logoColor=211B2B" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Jupyter-C9B6E4?style=for-the-badge&logo=jupyter&logoColor=211B2B" alt="Jupyter" />
 </td>
 </tr>
-
+<tr>
+<td align="center"><b>4. BACKEND & DEPLOYMENT</b></td>
+<td align="center">
+<img src="https://img.shields.io/badge/FastAPI-DCC9E8?style=for-the-badge&logo=fastapi&logoColor=211B2B" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-DCC9E8?style=for-the-badge&logo=flask&logoColor=211B2B" alt="Flask" />
+<img src="https://img.shields.io/badge/Uvicorn-DCC9E8?style=for-the-badge" alt="Uvicorn" />
+<img src="https://img.shields.io/badge/Render-DCC9E8?style=for-the-badge&logo=render&logoColor=211B2B" alt="Render" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>5. TOOLS</b></td>
+<td align="center">
+<img src="https://img.shields.io/badge/Linux-8F78B5?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-8F78B5?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-8F78B5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-8F78B5?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</td>
+</tr>
 </table>
 
 </div>
